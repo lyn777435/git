@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>你的名字。 · 四句台词</title>
+<link rel="stylesheet" href="home.css">
+</head>
+<body class="home">
+
+<header class="topbar">
+    <a class="mark" href="home.html">君の名は<span>。</span></a>
+
+    <nav class="nav" id="nav" aria-label="主导航">
+        <a class="nav-link is-active" href="#home">首页</a>
+        <a class="nav-link" href="#cast">角色</a>
+        <a class="nav-link" href="#photos">图片</a>
+        <a class="nav-link" href="#making">幕后制作</a>
+        <a class="nav-link" href="#contact">联系我们</a>
+    </nav>
+
+    <div class="who">
+        <span class="user" id="user">ygyqdlh</span>
+        <button type="button" class="quit" id="quit">退出</button>
+
+        <button type="button" class="burger" id="burger" aria-label="打开菜单" aria-expanded="false" aria-controls="nav">
+            <span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<div class="bar" aria-hidden="true"><span id="bar"></span></div>
+
+<section class="page is-on" id="home">
+
+    <div class="hero">
+        <div class="slides" aria-hidden="true">
+            <div class="slide is-on" style="--photo:url('image/carousel/2.jpg')">
+                <img src="image/carousel/2.jpg" alt="彗星划过夜空，少年与少女在环形山边相拥">
+            </div>
+            <div class="slide" style="--photo:url('image/carousel/1.jpg')">
+                <img src="image/carousel/1.jpg" alt="少女和少年走在草坡上，远处是湖与层叠的山影">
+            </div>
+            <div class="slide" style="--photo:url('image/carousel/3.jpg')">
+                <img src="image/carousel/3.jpg" alt="天台上两人抖开一条白床单，风把布吹得鼓起来">
+            </div>
+            <div class="slide" style="--photo:url('image/carousel/4.jpg')">
+                <img src="image/carousel/4.jpg" alt="三叶和同学骑车穿过小镇的坡道">
+            </div>
+            <div class="slide-veil"></div>
+        </div>
+
+        <h1 class="sr-only">你的名字。</h1>
+
+        <button type="button" class="slide-arrow prev" id="prevSlide" aria-label="上一张">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 4l-8 8 8 8"/>
+            </svg>
+        </button>
+
+        <button type="button" class="slide-arrow next" id="nextSlide" aria-label="下一张">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 4l8 8-8 8"/>
+            </svg>
+        </button>
+
+        <div class="slide-nav" role="tablist" aria-label="首页图片">
+            <button type="button" class="slide-dot on" role="tab" aria-selected="true" aria-label="第一张">
+                <span class="slide-no">01</span><span class="slide-line"></span>
+            </button>
+            <button type="button" class="slide-dot" role="tab" aria-selected="false" aria-label="第二张">
+                <span class="slide-no">02</span><span class="slide-line"></span>
+            </button>
+            <button type="button" class="slide-dot" role="tab" aria-selected="false" aria-label="第三张">
+                <span class="slide-no">03</span><span class="slide-line"></span>
+            </button>
+            <button type="button" class="slide-dot" role="tab" aria-selected="false" aria-label="第四张">
+                <span class="slide-no">04</span><span class="slide-line"></span>
+            </button>
+        </div>
+    </div>
+
+    <section class="plot">
+        <div class="plot-inner">
+            <header class="plot-head">
+                <p class="eyebrow">STORY · 剧情</p>
+                <h2 class="plot-title">剧情介绍</h2>
+                <p class="plot-meta">2016 · 106 分钟 · 新海诚</p>
+            </header>
+
+            <div class="plot-body">
+                <p>《你的名字。》是新海诚执导的动画长片，2016年在日本上映，由神木隆之介与上白石萌音分别为立花泷和宫水三叶配音。住在深山小镇系守町的女高中生三叶厌倦闭塞的生活，许愿下辈子做个东京帅哥，随后她与东京少年立花泷开始在睡梦中不定时地交换身体。</p>
+                <p>交换某天突然停止，泷凭着记忆一路寻访，才从一张海报上得知系守町早在三年前就被彗星碎片摧毁，三叶也在遇难者名单里。原来两人交换的不只是空间，还有相隔三年的时间。</p>
+                <p>泷喝下三叶留下的口嚼酒，回到彗星坠落当天，在白天与黑夜交界的“黄昏之时”与她真正相见，在她手心写下名字；三叶奔跑时张开手，看到的却是“喜欢你”。三叶说服父亲组织全镇避难，镇民大多生还，代价是两人失去了关于彼此的全部记忆。</p>
+                <p>五年后的东京，两人在神社石阶上擦肩而过，又几乎同时回头，问出那句“你的名字是？”。</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="film">
+        <div class="film-inner">
+            <header class="film-head">
+                <div>
+                    <p class="eyebrow">FOOTAGE · 影像</p>
+                    <h2 class="film-title">彗星之夜</h2>
+                </div>
+
+                <p class="film-note">1 分 27 秒 · <a href="video/story.mp4" target="_blank" rel="noopener">单独打开视频</a></p>
+            </header>
+
+            <figure class="film-frame">
+                <video id="storyVideo" controls playsinline preload="metadata"
+                       poster="image/carousel/2.jpg">
+                    <source src="video/story.mp4" type="video/mp4">
+                    你的浏览器太旧了，认不出 video 标签。
+                </video>
+            </figure>
+        </div>
+    </section>
+</section>
+
+<section class="photos page" id="photos">
+
+<div class="reel">
+
+    <article class="frame">
+        <div class="frame-bg" style="background-image:url('image/poster.webp')"></div>
+        <div class="frame-body">
+            <div class="frame-stage">
+                <figure class="frame-shot">
+                    <img src="image/poster.webp" alt="彗星划过天空，少年与少女各立一侧">
+                </figure>
+                <span class="frame-year">01</span>
+                <p class="frame-side">第一幕 · 相遇</p>
+            </div>
+            <p class="frame-desc">不管你在世界的哪个地方，我一定会，再次去见你。
+                <span class="en">Wherever you are in this world, I will come to see you again.</span></p>
+        </div>
+    </article>
+
+    <article class="frame">
+        <div class="frame-bg" style="background-image:url('image/thread.jpg')"></div>
+        <div class="frame-body">
+            <div class="frame-stage">
+                <figure class="frame-shot">
+                    <img src="image/thread.jpg" alt="两只伸向彼此的手，中间牵着红线">
+                </figure>
+                <span class="frame-year">02</span>
+                <p class="frame-side">第二幕 · 遗忘</p>
+            </div>
+            <p class="frame-desc">明明爱的至深，明明不想忘记，可是只有心碎的声音，却喊不出你的名字。
+                <span class="en">I loved you so much, I never wanted to forget — yet all I heard was my heart breaking.</span></p>
+        </div>
+    </article>
+
+    <article class="frame">
+        <div class="frame-bg" style="background-image:url('image/twilight.jpg')"></div>
+        <div class="frame-body">
+            <div class="frame-stage">
+                <figure class="frame-shot">
+                    <img src="image/twilight.jpg" alt="黄昏之时，少年与少女在山巅相对">
+                </figure>
+                <span class="frame-year">03</span>
+                <p class="frame-side">第三幕 · 告白</p>
+            </div>
+            <p class="frame-desc">傻瓜，记不得名字没关系，因为我喜欢你啊。
+                <span class="en">Silly — it is fine if you cannot remember my name, because I like you.</span></p>
+        </div>
+    </article>
+
+    <article class="frame">
+        <div class="frame-bg" style="background-image:url('image/night.jpg')"></div>
+        <div class="frame-body">
+            <div class="frame-stage">
+                <figure class="frame-shot">
+                    <img src="image/night.jpg" alt="星空下，两人站在坡道上望向彗星">
+                </figure>
+                <span class="frame-year">04</span>
+                <p class="frame-side">第四幕 · 重逢</p>
+            </div>
+            <p class="frame-desc">世间所有相遇，本就是久别重逢。
+                <span class="en">Every encounter in this world is nothing but a long-awaited reunion.</span></p>
+        </div>
+    </article>
+</div>
+
+<section class="gallery" id="gallery">
+    <header class="gallery-head">
+        <div class="gallery-head-l">
+            <p class="eyebrow">MUSUBI · 結</p>
+            <h2 class="gallery-title">聚结成状，时而回转。</h2>
+        </div>
+        <p class="gallery-lede">产灵把时间搓成绳。悬停任意一条，让它展开。</p>
+    </header>
+
+    <div class="strip-wrap" id="strips">
+        <button type="button" class="strip is-on" data-i="0" aria-label="聚结成状">
+            <img src="image/g1.jpg" alt="白昼，两个人被一道光分开">
+            <span class="strip-no">01</span><span class="strip-label">聚结成状</span>
+        </button>
+        <button type="button" class="strip" data-i="1" aria-label="交错纠缠">
+            <img src="image/g2.jpg" alt="入夜，两个人仍站在光的两边">
+            <span class="strip-no">02</span><span class="strip-label">交错纠缠</span>
+        </button>
+        <button type="button" class="strip" data-i="2" aria-label="时而回转">
+            <img src="image/g3.jpg" alt="黄昏的湖面，两个人握着手">
+            <span class="strip-no">03</span><span class="strip-label">时而回转</span>
+        </button>
+        <button type="button" class="strip" data-i="3" aria-label="中断">
+            <img src="image/g4.jpg" alt="城市的长阶梯，两个人擦肩而过">
+            <span class="strip-no">04</span><span class="strip-label">中断</span>
+        </button>
+        <button type="button" class="strip" data-i="4" aria-label="再度相连">
+            <img src="image/g5.jpg" alt="火山口里，光在两人之间绕成一圈">
+            <span class="strip-no">05</span><span class="strip-label">再度相连</span>
+        </button>
+    </div>
+
+    <p class="gallery-cap" id="cap">白昼。东京的柏油与糸守的草坡，被同一道光劈成两半。</p>
+</section>
+</section>
+
+<section class="cast page" id="cast">
+    <header class="cast-head">
+        <p class="eyebrow">CHARACTERS · 登場人物</p>
+        <h2 class="cast-title">两个身体，<br>一场交换。</h2>
+        <p class="cast-lede">每周两三次，醒来时是别人的一天。</p>
+    </header>
+
+    <div class="cast-tabs" role="tablist" aria-label="人物切换">
+        <button type="button" class="tab on" role="tab" aria-selected="true" data-i="0">
+            <span class="tab-no">01</span>立花泷</button>
+        <button type="button" class="tab" role="tab" aria-selected="false" data-i="1">
+            <span class="tab-no">02</span>宫水三叶</button>
+    </div>
+
+    <div class="cast-panel" data-i="0">
+
+        <article class="cast-card is-on" role="tabpanel" aria-label="立花泷">
+            <figure class="cast-photo">
+                <img src="image/taki.jpg" alt="立花泷朝镜头伸出手">
+            </figure>
+            <div class="cast-info">
+                <p class="cast-kana">TACHIBANA TAKI</p>
+                <h3>立花泷</h3>
+                <p class="cast-cv">CV 神木隆之介</p>
+                <div class="cast-bio">
+                    <p>东京都内高中的二年级生，独自住在四谷的公寓里。</p>
+                    <p>在意大利餐厅打工，想成为能亲手造出一整条街的建筑师。</p>
+                    <p>素描本从不离手，手机相册里全是楼梯、屋檐和光落下来的角度。</p>
+                    <p>某天醒来，胸口多了不该有的重量，窗外是从没见过的山与湖。</p>
+                    <p>他以为是梦，直到那场彗星，把两条时间缝在了一起。</p>
+                </div>
+                <ul class="cast-tags">
+                    <li>17 岁</li><li>东京</li><li>想当建筑师</li>
+                </ul>
+            </div>
+        </article>
+
+        <article class="cast-card" role="tabpanel" aria-label="宫水三叶">
+            <figure class="cast-photo">
+                <img src="image/mitsuha.jpg" alt="宫水三叶朝镜头伸出手">
+            </figure>
+            <div class="cast-info">
+                <p class="cast-kana">MIYAMIZU MITSUHA</p>
+                <h3>宫水三叶</h3>
+                <p class="cast-cv">CV 上白石萌音</p>
+                <div class="cast-bio">
+                    <p>飛騨糸守町的高二学生，宫水神社的巫女，也是镇上半个名人。</p>
+                    <p>家传的组纽手艺，她一编就是八年，把耐心和不甘一起编了进去。</p>
+                    <p>讨厌被人围观，讨厌父亲的选举，讨厌这个一眼就能望到头的小镇。</p>
+                    <p>她在笔记本上写下「下辈子请让我做东京的帅哥」，然后愿望生效了。</p>
+                    <p>只是没想到，那不是逃离，而是另一场奔赴的开始。</p>
+                </div>
+                <ul class="cast-tags">
+                    <li>17 岁</li><li>糸守町</li><li>神社巫女</li>
+                </ul>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<section class="making page" id="making">
+    <div class="making-inner">
+
+        <header class="making-head">
+            <p class="eyebrow">BEHIND THE SCENES · 幕后</p>
+            <h2 class="making-title">一条绳，<br>把八年光阴编在一起。</h2>
+            <p class="making-lede">
+                2013 年，新海诚写下「如果两个从没见过的人，在梦里交换了身体」这一句，
+                然后把它放了三年。等他终于动笔，糸守町的湖、四谷的阶梯、
+                黄昏那一瞬的天光，全都来自他实地走过的路。
+            </p>
+            <p class="making-lede">
+                全片 106 分钟，几乎每一卡都要过一遍分镜、原画、动画、上色、摄影。
+                主题曲《前前前世》在样片阶段就写好了，新海诚说他是听着那首歌，
+                把最后一场戏画完的。
+            </p>
+        </header>
+
+        <div class="stats">
+            <div class="stat">
+                <p class="stat-num">106<small>分钟</small></p>
+                <p class="stat-label">片长</p>
+            </div>
+            <div class="stat">
+                <p class="stat-num">250<small>亿日元</small></p>
+                <p class="stat-label">日本本土票房</p>
+            </div>
+            <div class="stat">
+                <p class="stat-num">1,930<small>万人次</small></p>
+                <p class="stat-label">日本观影人次</p>
+            </div>
+            <div class="stat">
+                <p class="stat-num">3<small>年</small></p>
+                <p class="stat-label">从起念到上映</p>
+            </div>
+        </div>
+
+        <div class="making-block">
+            <p class="block-title">从一句提纲，到一场彗星</p>
+            <ol class="line">
+                <li class="node">
+                    <span class="node-year">2013</span>
+                    <span class="node-title">一句提纲</span>
+                    <span class="node-text">写下「男女在梦里交换了身体」的一句话，然后把它放进了抽屉。</span>
+                </li>
+                <li class="node">
+                    <span class="node-year">2014</span>
+                    <span class="node-title">出发采景</span>
+                    <span class="node-text">飞驒古川的老街与图书馆、四谷的石阶、新宿的街口，光的角度全照着照片还原。</span>
+                </li>
+                <li class="node">
+                    <span class="node-year">2015</span>
+                    <span class="node-title">动笔</span>
+                    <span class="node-text">田中将贺的人物设定定稿；RADWIMPS 在画完之前，就把四首歌交了出来。</span>
+                </li>
+                <li class="node">
+                    <span class="node-year">2016</span>
+                    <span class="node-title">8 · 26 上映</span>
+                    <span class="node-text">东宝发行，首周登顶，此后一路走到日本影史票房前列。</span>
+                </li>
+            </ol>
+        </div>
+
+        <div class="making-block">
+            <p class="block-title">班底</p>
+            <div class="staff-grid">
+                <article class="staff">
+                    <p class="staff-role">原作 · 脚本 · 监督</p>
+                    <p class="staff-name">新海诚</p>
+                    <p class="staff-desc">剧本、分镜、大半的美术都由他一人完成。这个故事在他抽屉里躺了三年。</p>
+                </article>
+                <article class="staff">
+                    <p class="staff-role">角色设计</p>
+                    <p class="staff-name">田中将贺</p>
+                    <p class="staff-desc">《未闻花名》《心欲呼喊》的人物原案。他把新海诚的线条改得能演出表情。</p>
+                </article>
+                <article class="staff">
+                    <p class="staff-role">作画监督</p>
+                    <p class="staff-name">安藤雅司</p>
+                    <p class="staff-desc">吉卜力出身，《幽灵公主》《千与千寻》的原画。负责让每一卡都站得住。</p>
+                </article>
+                <article class="staff">
+                    <p class="staff-role">企划 · 制片</p>
+                    <p class="staff-name">川村元气</p>
+                    <p class="staff-desc">东宝的制片人，把这部片子推上日程的人。片名也是他拍板定下的。</p>
+                </article>
+                <article class="staff">
+                    <p class="staff-role">音乐</p>
+                    <p class="staff-name">RADWIMPS</p>
+                    <p class="staff-desc">四首歌在作画完成前就写好了。最后一场戏，是听着它们画完的。</p>
+                </article>
+                <article class="staff">
+                    <p class="staff-role">配音</p>
+                    <p class="staff-name">神木隆之介 · 上白石萌音</p>
+                    <p class="staff-desc">泷与三叶的声音。全片九成的对话，靠这两条声线撑起来。</p>
+                </article>
+            </div>
+        </div>
+
+        <figure class="making-quote">
+            <p class="quote-jp">思ひつつ寝ればや人の見えつらむ<br>夢と知りせば覚めざらましを</p>
+            <p class="quote-cn">梦里相逢人不见，<br>若知是梦何须醒。</p>
+            <figcaption class="quote-src">小野小町 ·《古今和歌集》· 片中课堂上念的那一首</figcaption>
+        </figure>
+
+    </div>
+</section>
+
+<footer class="end page" id="contact">
+    <div class="contact-inner">
+
+        <div class="contact-head">
+            <div class="contact-head-text">
+                <p class="contact-eyebrow">CONTACT · 留言</p>
+                <p class="contact-quote">我们好像，<br>在哪里见过<span>。</span></p>
+                <p class="contact-lede">不用署名也行。写一句留在这里，路过的人看到，大概就是那个「好像见过」的人。</p>
+            </div>
+
+            <figure class="contact-poster">
+                <img src="image/ending.jpg" alt="两个人隔着天空伸出手，指尖连着红线">
+            </figure>
+        </div>
+
+        <div class="contact-grid">
+
+            <form class="msg-form" id="msgForm" novalidate>
+                <div class="field">
+                    <label for="fName">你的名字</label>
+                    <input id="fName" name="name" type="text" maxlength="20" autocomplete="name" placeholder="比如：立花泷">
+                </div>
+
+                <div class="field">
+                    <label for="fFrom">你来自哪里 <span class="opt">选填</span></label>
+                    <input id="fFrom" name="from" type="text" maxlength="24" placeholder="比如：东京 · 四谷">
+                </div>
+
+                <div class="field">
+                    <label for="fText">想说的话</label>
+                    <textarea id="fText" name="text" rows="4" maxlength="200" placeholder="我好像，在哪里见过你。"></textarea>
+                </div>
+
+                <button type="submit" class="msg-submit">提 交</button>
+
+                <p class="msg-status" id="msgStatus" role="status" aria-live="polite"></p>
+            </form>
+
+            <section class="msg-board" aria-labelledby="boardTitle">
+                <div class="msg-board-head">
+                    <h3 id="boardTitle">收到的留言</h3>
+                    <span class="msg-count"><b id="msgCount">0</b> 封</span>
+                </div>
+                <ul class="msg-list" id="msgList"></ul>
+                <p class="msg-empty" id="msgEmpty">还没有人说话。第一句，留给你。</p>
+            </section>
+        </div>
+
+        <div class="contact-foot">
+            <a class="contact-mail" href="mailto:hello@kiminonawa.site">hello@kiminonawa.site</a>
+            <button type="button" class="back-top" id="top">回到顶部</button>
+        </div>
+    </div>
+</footer>
+
+<nav class="dots" id="dots" aria-label="章节">
+    <button type="button" data-go="0" aria-label="第一幕"><span class="dot"></span></button>
+    <button type="button" data-go="1" aria-label="第二幕"><span class="dot"></span></button>
+    <button type="button" data-go="2" aria-label="第三幕"><span class="dot"></span></button>
+    <button type="button" data-go="3" aria-label="第四幕"><span class="dot"></span></button>
+</nav>
+
+<script src="home.js"></script>
+</body>
+</html>
